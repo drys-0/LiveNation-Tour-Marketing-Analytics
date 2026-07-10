@@ -1,0 +1,6 @@
+event_id,artist_name,music_genre,venue_name,ticket_capacity,base_ticket_price
+EV-101,"Travis Scott",Hip-Hop,"Barclays Center",19000,120.00
+EV-102,"Billie Eilish",Alternative,"Barclays Center",19000,110.00
+EV-103,"Zach Bryan",Country,"MetLife Stadium",82500,135.00
+EV-104,"Post Malone",Pop/Rock,"MetLife Stadium",82500,95.00
+EV-105,Gunna,Hip-Hop,"Brooklyn Paramount",2700,75.00

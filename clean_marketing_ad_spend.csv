@@ -1,0 +1,9 @@
+ad_id,event_id,media_channel,invoice_cost,total_impressions
+AD-901,EV-101,"Paid Meta Social",4500.00,250000
+AD-902,EV-101,"Spotify Audio",3000.00,180000
+AD-903,EV-101,"Grassroots Flyers",500.00,15000
+AD-904,EV-102,"Paid Meta Social",5000.00,310000
+AD-905,EV-102,"NYC Local Radio",6000.00,750000
+AD-906,EV-103,"Paid Meta Social",12000.00,980000
+AD-907,EV-103,"Spotify Audio",8000.00,520000
+AD-908,EV-104,"Paid Meta Social",10000.00,850000

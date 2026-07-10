@@ -1,0 +1,9 @@
+transaction_id,event_id,fan_age_group,fan_zip_code,tickets_purchased,promo_code_used,revenue_generated
+TX-001,EV-101,18-24,11201,2,No,240.00
+TX-002,EV-101,25-34,10001,4,Yes,432.00
+TX-003,EV-102,18-24,7073,1,No,110.00
+TX-004,EV-103,25-34,11201,2,No,270.00
+TX-005,EV-103,35-44,10003,4,No,540.00
+TX-006,EV-104,18-24,11205,2,Yes,171.00
+TX-007,EV-104,25-34,7073,3,No,285.00
+TX-008,EV-105,18-24,11201,2,No,150.00
